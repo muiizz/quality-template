@@ -14,7 +14,7 @@ dev = [
   "hypothesis==6.170.17",
   "mutmut==3.8.1",
   "pre-commit==4.7.0",
-  "sqlfluff==4.5.0",
+  "sqlfluff==4.6.0",
 ]
 
 [tool.uv]
